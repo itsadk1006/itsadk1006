@@ -64,7 +64,7 @@ Author: Aditya Kumar
 ```text
 ╔═[ TERMINAL UPLINK :: 22 Dec 2026 ]═══════════╗
 ║ CONTRIBUTIONS (1Y)   :: 210                  ║
-║ CURRENT STREAK       :: 1 day                ║
+║ CURRENT STREAK       :: 0 days               ║
 ║ LONGEST STREAK (1Y)  :: 7 days               ║
 ║ PUBLIC REPOS         :: 6                    ║
 ║ STARS EARNED         :: 0                    ║
